@@ -36,8 +36,7 @@ UniTransit/
 
 | Role | Uni ID | Password | Name |
 | :--- | :--- | :--- | :--- |
-| Student | `24F-0779` | `123456` | Alia |
-| Student | `24F-6061` | `123456` | Faizan |
+| Student | `24F-0779` | `123456` | Ans |
 | Admin / Driver | `ADMIN-01` | `admin123` | Transport Office |
 
 ---
